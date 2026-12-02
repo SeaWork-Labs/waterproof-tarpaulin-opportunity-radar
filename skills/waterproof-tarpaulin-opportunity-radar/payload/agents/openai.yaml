@@ -1,0 +1,21 @@
+version: "3.1.1"
+interface:
+  display_name: 保标·防水篷布商机雷达
+  display_name_en: Waterproof Tarpaulin Opportunity Radar
+  short_description: 检索防水篷布、篷布及相关覆盖材料采购线索，区分相邻品类并保留原文来源。
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $waterproof-tarpaulin-opportunity-radar 查询防水篷布采购线索，默认全国近30天第1页10条；区分成品篷布、材料卷材与相邻产品，分析时默认近6个月最多5页并披露样本范围。
+display_name: 保标·防水篷布商机雷达
+display_name_en: Waterproof Tarpaulin Opportunity Radar
+short_description: 检索防水篷布、篷布及相关覆盖材料采购线索，区分相邻品类并保留原文来源。
+description: 查询防水篷布及相关产品的采购意向与招标公告；默认全国近30天第1页10条，分析默认近6个月且最多5页样本，不自动逐条读取详情或附件。
+default_prompt: 使用 $waterproof-tarpaulin-opportunity-radar 查询防水篷布采购线索，默认全国近30天第1页10条；区分成品篷布、材料卷材与相邻产品，分析时默认近6个月最多5页并披露样本范围。
+examples_zh:
+  - 查全国近30天防水篷布采购公告，默认先看第1页，列出标题、地区、采购人、发布日期和原文链接。
+  - 查山东近30天篷布、防雨布和涂塑帆布相关招采，区分成品篷布、材料采购与帐篷篷房项目。
+  - 分析江苏近6个月防水篷布采购线索，说明实际覆盖页数、条数和限制，并按原文核验材质、尺寸及采购数量。
+examples_en:
+  - Find nationwide waterproof-tarpaulin procurement notices from the past 30 days, starting with page one and preserving source links.
+  - Search Shandong for tarpaulin, rainproof-cover, and coated-canvas tenders; distinguish finished covers, material purchases, and tent projects.
+  - Analyze Jiangsu waterproof-tarpaulin leads from the past six months, disclose sampled pages and limits, and verify material, dimensions, and quantity from source documents.
